@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="v6_1_5/v6_1_5.csproj" />
+  <Project Path="v7_0_0/v7_0_0.csproj" />
+  <Project Path="v7_1_0-preview1/v7_1_0-preview1.csproj" />
+</Solution>
